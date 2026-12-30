@@ -1,0 +1,49 @@
+/* Aerostar Edge articles. Loads after styles.css and universities.css */
+.art-hero{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:48px;padding:24px;border-radius:var(--r-lg);background:var(--light)}
+.art-hero .copy{align-self:center;padding:32px 0 32px 40px}.art-hero h1{font-size:calc(clamp(38px,4.2vw,60px) - 4px);line-height:1.08}.art-hero .lead{max-width:460px;margin-top:20px}
+.art-hero .photo{height:340px}.art-hero .photo img{object-position:50% 78%!important}
+.library{display:grid;grid-template-columns:208px minmax(0,1fr);gap:48px;padding-block:64px 112px}
+.side{position:sticky;top:112px;align-self:start;display:grid;gap:4px}
+.side a{padding:14px 18px;border-radius:var(--r-btn);font-weight:var(--w-button);font-size:15px;line-height:1.45;transition:background .25s,color .25s}.side a[href]:hover{color:var(--blue)}.side [aria-current]{background:var(--light);color:var(--blue)}
+.shelf-row{scroll-margin-top:112px}.shelf-row+.shelf-row,.promo+.shelf-row{margin-top:72px}
+.shelf-head{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;margin-bottom:28px}.shelf-head h2{font-size:var(--fs-section);line-height:1.25}
+.library .cards{gap:20px}.library .card{background:#fff;border:1px solid var(--line);padding:16px;transition:border-color .3s,box-shadow .3s}.library .card:hover{border-color:#CFDBF7;box-shadow:0 12px 32px rgba(0,0,0,.08)}
+.library .card .photo{position:relative;height:190px;margin-bottom:18px}.library .card h3{font-size:19px;padding-inline:4px}.library .card p{font-size:15px;line-height:1.55;margin:8px 0 18px;padding-inline:4px}.library .card .foot{padding-inline:4px}
+.tag{position:absolute;top:10px;left:10px;background:#fff;color:var(--blue);border-radius:8px;padding:5px 12px;font-weight:var(--w-label);font-size:13px;line-height:20px}
+.promo{display:flex;align-items:center;justify-content:space-between;gap:32px;margin-top:72px;padding:40px;border-radius:var(--r-lg);background:var(--blue);color:#fff}.promo h2{font-size:28px;line-height:1.25}.promo p{font-size:18px;margin-top:8px;max-width:460px;text-wrap:pretty}.promo .btn{flex:none}
+@media(max-width:1199px){.art-hero .copy{padding-left:24px}.art-hero .photo{height:300px}.library{grid-template-columns:168px minmax(0,1fr);gap:28px}.side a{padding:12px 14px}.library .cards{gap:14px}.library .card{padding:12px}.library .card .photo{height:150px}.library .card h3{font-size:17px}}
+@media(max-width:959px){
+  .library{grid-template-columns:minmax(0,1fr);gap:36px;padding-block:32px 80px}.side{position:static;display:flex;overflow-x:auto;scrollbar-width:none;margin-inline:calc(-1*var(--side));padding:4px var(--side)}.side a{flex:none;padding:10px 16px;border:1px solid var(--line);white-space:nowrap}.side [aria-current]{border-color:var(--light)}
+  .library .card .photo{height:100%;min-height:170px;margin:0}.library .card h3{font-size:20px}.library .card p{font-size:16px}
+}
+@media(max-width:639px){
+  .art-hero{grid-template-columns:1fr;padding:16px;gap:20px}.art-hero .copy{padding:16px 8px 0}.art-hero .photo{height:240px}
+  .library .card .photo{height:204px;min-height:0;margin-bottom:16px}.shelf-row+.shelf-row,.promo+.shelf-row,.promo{margin-top:52px}
+  .promo{flex-direction:column;align-items:stretch;gap:24px;padding:28px 24px}.promo h2{font-size:24px}.promo p{font-size:16px}
+}
+
+/* Links that cover a card */
+.library .card,.after .card,.read .card{position:relative}.card .cover::after{border-radius:var(--r-lg)}.card:hover .cover{color:var(--blue)}.card:hover .photo img{transform:scale(1.04)}
+
+/* One article */
+.guide{max-width:calc(1080px + 2*var(--side));padding-top:32px}
+.guide .crumb{flex-wrap:wrap}.guide h1{font-size:clamp(34px,3.7vw,54px);line-height:1.1;letter-spacing:var(--ls-hero);max-width:860px}
+.guide .dek{font-size:clamp(18px,1.6vw,22px);line-height:1.55;color:#56617A;margin:16px 0 14px;max-width:720px;text-wrap:pretty}
+.guide .cover-photo{aspect-ratio:2.3;border-radius:var(--r-lg);margin:32px 0 48px}.guide .cover-photo.crew img{object-position:50% 12%!important}
+.columns{display:grid;grid-template-columns:minmax(0,1fr) 270px;gap:64px;align-items:start}
+.text h2{scroll-margin-top:112px}.text>:last-child{margin-bottom:0}
+.rail{position:sticky;top:112px;display:grid;gap:24px}
+.toc b{display:block;font-weight:var(--w-label);margin-bottom:10px}.toc ul{border-left:2px solid #D5E0FA}.toc a{display:block;padding:7px 0 7px 16px;font-size:15px;line-height:1.45;color:#56617A;margin-left:-2px;border-left:2px solid transparent;transition:color .25s,border-color .25s}.toc a:hover{color:var(--blue);border-color:var(--blue)}
+.enrol{background:var(--light);border-radius:var(--r-card);padding:22px}.enrol b{display:block;font-weight:var(--w-label);font-size:18px;line-height:1.4}.enrol p{font-size:15px;line-height:1.55;color:#56617A;margin:4px 0 18px}.enrol .btn{width:100%;min-height:48px}
+.after{padding:80px 0 104px}.after .cards{gap:20px}.after .card{background:#fff;border:1px solid var(--line);padding:16px;transition:border-color .3s,box-shadow .3s}.after .card:hover{border-color:#CFDBF7;box-shadow:0 12px 32px rgba(0,0,0,.08)}.after .card .photo{height:200px;margin-bottom:18px}.after .card h3{font-size:19px;padding-inline:4px}.after .card p{font-size:15px;line-height:1.55;margin:8px 0 18px;padding-inline:4px}.after .card .foot{padding-inline:4px}
+@media(max-width:1199px){.columns{gap:40px;grid-template-columns:minmax(0,1fr) 240px}}
+@media(max-width:959px){
+  .guide .cover-photo{margin:28px 0 32px}.columns{grid-template-columns:minmax(0,1fr);gap:32px}.rail{display:contents}.toc{order:-1;background:var(--subtle);border:1px solid var(--line);border-radius:var(--r-card);padding:20px 22px}.enrol{order:2}
+  .after .card .photo{height:100%;min-height:170px;margin:0}.after .card h3{font-size:20px}.after .card p{font-size:16px}
+}
+@media(max-width:639px){.guide{padding-top:24px}.guide .cover-photo{aspect-ratio:1.7;margin:24px 0 28px}.after{padding:52px 0 64px}.after .card .photo{height:204px;min-height:0;margin-bottom:16px}}
+
+#degrees{scroll-margin-top:180px}#degrees:target{border-color:var(--blue)}
+
+/* Light blue cards */
+.library .card,.after .card{background:var(--light)}
